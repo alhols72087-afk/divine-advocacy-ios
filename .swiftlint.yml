@@ -1,0 +1,39 @@
+disabled_rules:
+  - trailing_whitespace
+
+opt_in_rules:
+  - empty_count
+  - closure_spacing
+  - overridden_super_call
+  - redundant_nil_coalescing
+
+included:
+  - Divine Advocacy
+
+excluded:
+  - Pods
+  - .build
+  - DerivedData
+
+line_length:
+  warning: 140
+  error: 200
+
+type_body_length:
+  warning: 350
+  error: 500
+
+file_length:
+  warning: 500
+  error: 800
+
+function_body_length:
+  warning: 80
+  error: 120
+
+identifier_name:
+  min_length: 2
+  excluded:
+    - id
+    - x
+    - y
