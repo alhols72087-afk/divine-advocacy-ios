@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "cursor/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build
+        run: |
+          xcodebuild \
+            -project "Divine Advocacy.xcodeproj" \
+            -scheme "Divine Advocacy" \
+            -destination "platform=iOS Simulator,name=iPhone 15,OS=17.5" \
+            -configuration Debug \
+            build \
+            CODE_SIGNING_ALLOWED=NO
