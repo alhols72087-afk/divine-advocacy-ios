@@ -1,0 +1,16 @@
+# Clone your repository
+git clone https://github.com/alhols72087-afk/divine-advocacy-ios.git
+cd divine-advocacy-ios
+
+# Create the necessary directories
+mkdir -p "Divine Advocacy/App"
+mkdir -p "Divine Advocacy/Core/Managers"
+mkdir -p "Divine Advocacy/Models/Domain"
+mkdir -p "Divine Advocacy/UI/Components"
+mkdir -p .github/workflows
+
+# Add all the files (you can copy-paste the code from the files I created)
+# Then commit and push
+git add .
+git commit -m "Initial commit: Complete project structure, execution plan, and core files"
+git push origin main
