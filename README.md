@@ -1,4 +1,4 @@
-# Divine Advocacy — iOS App
+# Divine Advocacy — iOS & Android Apps
 
 **Divine Advocacy** is a native iOS application built with Swift and SwiftUI that empowers advocates, paralegals, and attorneys to manage legal advocacy cases, access legal resources, and support clients seeking justice.
 
@@ -122,6 +122,59 @@ See [`.github/workflows/ios-ci.yml`](.github/workflows/ios-ci.yml).
 | Background | iOS system grouped background |
 | UI Framework | SwiftUI |
 | Icons | SF Symbols |
+
+---
+
+---
+
+## Android App
+
+The Android app lives in the `android/` directory and mirrors the iOS app using **Kotlin + Jetpack Compose + Material 3**.
+
+### Android Requirements
+
+| Requirement | Version |
+|-------------|---------|
+| Android Studio | Hedgehog (2023.1.1)+ |
+| Min SDK | 26 (Android 8.0) |
+| Target SDK | 34 (Android 14) |
+| Kotlin | 2.0.0 |
+| Compose BOM | 2024.06.00 |
+
+### Android Architecture
+
+```
+android/app/src/main/java/com/divineadvocacy/app/
+├── DivineAdvocacyApp.kt          # Application class
+├── MainActivity.kt               # Single activity host
+├── data/
+│   ├── model/                    # Kotlin data classes (AdvocacyCase, User, LegalResource)
+│   └── repository/               # StateFlow-based repositories with SharedPreferences
+├── ui/
+│   ├── theme/                    # Material3 color scheme, typography
+│   ├── navigation/               # NavGraph, Screen sealed class
+│   ├── components/               # Reusable composables
+│   └── screens/                  # Screen composables + ViewModels
+│       ├── onboarding/           # HorizontalPager walkthrough
+│       ├── auth/                 # Login screen
+│       ├── home/                 # Dashboard
+│       ├── cases/                # Cases list, detail, new case
+│       ├── resources/            # Legal resources
+│       └── profile/              # Profile + settings
+```
+
+### Android Getting Started
+
+```bash
+# Open the android module in Android Studio
+open android/  # or File → Open → select android/ folder
+
+# Or build from command line:
+cd android
+./gradlew assembleDebug
+```
+
+Use the same demo credentials: `demo@divineadvocacy.org` / `demo123`
 
 ---
 

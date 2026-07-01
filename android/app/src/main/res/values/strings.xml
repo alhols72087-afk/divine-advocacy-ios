@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Divine Advocacy</string>
+    <string name="app_tagline">Your Rights, Our Mission</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="demo_credentials">Demo: demo@divineadvocacy.org / demo123</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_cases">Cases</string>
+    <string name="nav_resources">Resources</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Cases -->
+    <string name="new_case">New Case</string>
+    <string name="case_title">Case Title</string>
+    <string name="client_name">Client Name</string>
+    <string name="case_type">Case Type</string>
+    <string name="priority">Priority</string>
+    <string name="description">Description</string>
+    <string name="case_details">Case Details</string>
+    <string name="add_note">Add a note…</string>
+    <string name="update_status">Update Status</string>
+    <string name="no_cases_found">No cases found</string>
+    <string name="create_case">Create Case</string>
+
+    <!-- Resources -->
+    <string name="search_resources">Search guides, templates…</string>
+    <string name="featured">Featured</string>
+    <string name="min_read">min read</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="bio">Bio</string>
+    <string name="total_cases">Total Cases</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="rate_app">Rate the App</string>
+    <string name="about">About</string>
+    <string name="sign_out_confirm">Are you sure you want to sign out of Divine Advocacy?</string>
+
+    <!-- Accessibility -->
+    <string name="back">Back</string>
+    <string name="send_note">Send note</string>
+</resources>
