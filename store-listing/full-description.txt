@@ -1,0 +1,30 @@
+Divine Advocacy puts legal support in your pocket — helping advocates, paralegals, attorneys, and their clients navigate the justice system with confidence.
+
+━━━ CASE MANAGEMENT ━━━
+• Create and track advocacy cases from first contact to resolution
+• Set case type (employment, housing, immigration, family law, civil rights, and more)
+• Assign priority levels (Low / Medium / High / Urgent)
+• Update case status at every stage (New → Active → Pending → Resolved → Closed)
+• Add timestamped notes to build a full case history
+• Search and filter your entire caseload instantly
+
+━━━ LEGAL RESOURCES ━━━
+• Browse expert legal guides, document templates, and reference articles
+• Search by keyword or filter by category
+• Featured resources surfaced for quick access
+• Read-time estimates so you know what to expect
+
+━━━ FOR ADVOCATES ━━━
+• Manage multiple clients from one clean dashboard
+• See at-a-glance stats: active, pending, and resolved cases
+• Profile management for your organization and role
+• Push notifications for case updates and deadlines (coming soon)
+
+━━━ PRIVATE & SECURE ━━━
+• All case data is stored locally on your device
+• No account sharing — your data never leaves your phone
+• Session-based authentication
+
+Divine Advocacy is built for legal aid societies, pro bono clinics, advocacy nonprofits, and individual practitioners who believe everyone deserves access to justice.
+
+Download today and start your first case in minutes.

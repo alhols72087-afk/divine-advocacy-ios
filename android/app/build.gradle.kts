@@ -1,9 +1,23 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
 }
 
+// ── Signing ────────────────────────────────────────────────────────────────
+// Priority: CI env vars → local keystore.properties → unsigned (debug only)
+val keystoreProps = Properties()
+val keystorePropsFile = rootProject.file("keystore.properties")
+if (keystorePropsFile.exists()) {
+    keystoreProps.load(keystorePropsFile.inputStream())
+}
+
+fun signingProp(key: String): String? =
+    keystoreProps.getProperty(key) ?: System.getenv(key.uppercase().replace(".", "_"))
+
+// ── Android ────────────────────────────────────────────────────────────────
 android {
     namespace = "com.divineadvocacy.app"
     compileSdk = 34
@@ -12,12 +26,28 @@ android {
         applicationId = "com.divineadvocacy.app"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
+        versionName = System.getenv("VERSION_NAME") ?: "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
+        }
+    }
+
+    signingConfigs {
+        create("release") {
+            val storeFilePath = signingProp("storeFile") ?: System.getenv("KEYSTORE_PATH")
+            val storePassVal  = signingProp("storePassword") ?: System.getenv("STORE_PASSWORD")
+            val keyAliasVal   = signingProp("keyAlias") ?: System.getenv("KEY_ALIAS")
+            val keyPassVal    = signingProp("keyPassword") ?: System.getenv("KEY_PASSWORD")
+
+            if (storeFilePath != null && storePassVal != null && keyAliasVal != null && keyPassVal != null) {
+                storeFile = file(storeFilePath)
+                storePassword = storePassVal
+                keyAlias = keyAliasVal
+                keyPassword = keyPassVal
+            }
         }
     }
 
@@ -34,7 +64,18 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            val releaseConfig = signingConfigs.getByName("release")
+            if (releaseConfig.storeFile != null) {
+                signingConfig = releaseConfig
+            }
         }
+    }
+
+    // Required by Play Store: only arm64-v8a + x86_64 in production AAB splits
+    bundle {
+        language { enableSplit = true }
+        density  { enableSplit = true }
+        abi      { enableSplit = true }
     }
 
     compileOptions {
@@ -48,6 +89,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     packaging {
