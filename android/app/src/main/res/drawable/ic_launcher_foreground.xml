@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground — gold gavel / scales motif -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow circle -->
+    <path
+        android:fillColor="#33C9A96E"
+        android:pathData="M54,54m-40,0a40,40 0 1,0 80,0a40,40 0 1,0 -80,0" />
+
+    <!-- Scale beam (horizontal bar) -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M28,52 L80,52 Q82,52 82,54 Q82,56 80,56 L28,56 Q26,56 26,54 Q26,52 28,52Z" />
+
+    <!-- Scale centre post -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M52,54 L52,72 Q52,74 54,74 Q56,74 56,72 L56,54Z" />
+
+    <!-- Scale base -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M44,72 L64,72 Q66,72 66,74 Q66,76 64,76 L44,76 Q42,76 42,74 Q42,72 44,72Z" />
+
+    <!-- Left scale pan -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M26,54 Q20,60 20,66 Q20,68 22,68 L36,68 Q38,68 38,66 Q38,60 32,54Z"
+        android:fillAlpha="0.9" />
+
+    <!-- Right scale pan -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M82,54 Q76,60 76,66 Q76,68 78,68 L92,68 Q94,68 94,66 Q94,60 88,54Z"
+        android:fillAlpha="0.9" />
+
+    <!-- Left pan line -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M28,54 Q29,58 29,60 L31,60 Q31,58 32,54Z" />
+
+    <!-- Right pan line -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M76,54 Q77,58 77,60 L79,60 Q79,58 80,54Z" />
+
+    <!-- Top pivot knob -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M54,36m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+</vector>

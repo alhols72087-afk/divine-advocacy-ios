@@ -1,0 +1,49 @@
+# ─── Credentials & secrets ────────────────────────────────────────────────────
+keystore.properties
+*.jks
+*.keystore
+google-services.json
+play-store-key.json
+service-account.json
+*.p12
+*.pem
+
+# ─── Android ──────────────────────────────────────────────────────────────────
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/app/release.keystore
+android/**/*.iml
+.idea/
+*.iml
+
+# ─── Gradle caches ────────────────────────────────────────────────────────────
+.gradle/
+**/build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ─── iOS / Xcode ──────────────────────────────────────────────────────────────
+*.xcworkspace
+!*.xcodeproj/*.xcworkspace
+xcuserdata/
+DerivedData/
+.build/
+Pods/
+*.resolved
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ─── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+
+# ─── Editor ───────────────────────────────────────────────────────────────────
+.vscode/
+*.orig

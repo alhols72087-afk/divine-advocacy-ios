@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colours (also defined in Compose theme) -->
+    <color name="navy_blue">#FF1A2744</color>
+    <color name="gold_accent">#FFC9A96E</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- System / splash -->
+    <color name="splash_background">#FF1A2744</color>
+</resources>
